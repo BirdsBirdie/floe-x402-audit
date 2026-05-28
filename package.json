@@ -1,0 +1,13 @@
+{
+  "name": "floe-project",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@coinbase/agentkit": "latest",
+    "dotenv": "^17.4.2",
+    "floe-agent": "latest"
+  },
+  "scripts": {
+    "start": "node agent.js"
+  }
+}
